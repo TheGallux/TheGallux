@@ -47,8 +47,8 @@ There usually is.
 ## 📊 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheGallux&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheGallux&layout=compact&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" height="165">
+ <img src="https://streak-stats.demolab.com/?user=TheGallux&theme=dark&hide_border=false)" height="165">
+ <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=TheGallux&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" height="165">
 </p>
 
 ---
